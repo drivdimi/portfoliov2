@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dragomir — UX/UI Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+<style>
+:root{
+ --bg:#fbfcff;--text:#0f172a;--muted:#64748b;--accent:#6366f1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Inter,system-ui,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+img,video{max-width:100%;border-radius:24px}
+nav{
+ position:fixed;top:0;width:100%;z-index:100;
+ display:flex;justify-content:space-between;align-items:center;
+ padding:20px 8vw;
+ background:rgba(251,252,255,.85);
+ backdrop-filter:blur(12px);
+ font-weight:500;
+}
+nav ul{display:flex;gap:32px;list-style:none}
+section{padding:140px 8vw}
+.hero{
+ min-height:100vh;
+ display:grid;
+ grid-template-columns:1.1fr 1fr;
+ gap:64px;
+ align-items:center;
+}
+.hero h1{
+ font-size:clamp(3.2rem,6vw,5.8rem);
+ line-height:1.05;
+}
+.hero p{
+ margin-top:24px;
+ font-size:1.15rem;
+ color:var(--muted);
+ max-width:520px;
+}
+.cta{
+ margin-top:32px;
+ display:inline-block;
+ padding:14px 28px;
+ background:var(--accent);
+ color:#fff;
+ border-radius:999px;
+ font-weight:500;
+}
+.hero-media video{
+ width:100%;
+ height:520px;
+ object-fit:cover;
+}
+.projects{
+ background:#f1f5ff;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+ gap:48px;
+}
+.card img{height:300px;object-fit:cover}
+.card h3{margin-top:16px;font-size:1.4rem}
+.split{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:80px;
+ align-items:center;
+}
+footer{
+ padding:80px 8vw;
+ border-top:1px solid #e5e7eb;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav>
+ <a href="index.html">Dragomir</a>
+ <ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="services.html">Services</a></li>
+  <li><a href="contact.html">Contact</a></li>
+ </ul>
+</nav>
+
+
+<section class="hero">
+ <div>
+  <h1>Designing calm, human digital experiences</h1>
+  <p>I help ambitious teams turn complex ideas into elegant, intuitive products through research-driven UX and refined UI design.</p>
+  <a class="cta">View selected work</a>
+ </div>
+ <div class="hero-media">
+  <video autoplay muted loop playsinline src="https://cdn.coverr.co/videos/coverr-working-on-laptop-3936/1080p.mp4"></video>
+ </div>
+</section>
+
+<section class="projects">
+ <h2 style="font-size:2.8rem;margin-bottom:60px">Selected projects</h2>
+ <div class="grid">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a">
+   <h3>Fintech Mobile Platform</h3>
+   <p class="muted">Building trust and clarity in financial products.</p>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786">
+   <h3>SaaS Analytics Dashboard</h3>
+   <p class="muted">Turning complex data into insight.</p>
+  </div>
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+   <h3>AI Startup Experience</h3>
+   <p class="muted">Humanizing artificial intelligence.</p>
+  </div>
+ </div>
+</section>
+
+<section class="split">
+ <div>
+  <h2 style="font-size:2.6rem">A thoughtful design process</h2>
+  <p>From discovery and research to wireframes, UI, and delivery — I collaborate closely with teams to ensure design decisions are grounded in real user needs.</p>
+ </div>
+ <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984">
+</section>
+
+<section>
+ <h2 style="font-size:2.6rem">Let’s build something meaningful</h2>
+ <p>Have a project in mind? I’m always open to discussing new ideas and collaborations.</p>
+ <a class="cta">Start a project</a>
+</section>
+
+<footer>
+ <p>© 2026 Dragomir</p>
+ <p>hello@dragomir.design</p>
+</footer>
+
+<script>
+gsap.from("nav",{y:-40,opacity:0,duration:.8,ease:"power2.out"})
+gsap.from(".hero div",{opacity:0,y:40,stagger:.15,duration:1,ease:"power3.out"})
+</script>
+
+</body>
+</html>

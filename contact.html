@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Dragomir</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+<style>
+:root{
+ --bg:#fbfcff;--text:#0f172a;--muted:#64748b;--accent:#6366f1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Inter,system-ui,sans-serif;
+ background:var(--bg);
+ color:var(--text);
+ line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;border-radius:28px}
+nav{
+ position:fixed;top:0;width:100%;z-index:100;
+ display:flex;justify-content:space-between;align-items:center;
+ padding:20px 8vw;
+ background:rgba(251,252,255,.85);
+ backdrop-filter:blur(12px);
+ font-weight:500;
+}
+nav ul{display:flex;gap:32px;list-style:none}
+section{padding:140px 8vw}
+.hero{
+ min-height:70vh;
+ display:grid;
+ grid-template-columns:1.1fr 1fr;
+ gap:80px;
+ align-items:center;
+}
+.hero h1{
+ font-size:clamp(3rem,5.5vw,5rem);
+ line-height:1.05;
+}
+.hero p{
+ margin-top:24px;
+ font-size:1.15rem;
+ color:var(--muted);
+ max-width:520px;
+}
+.cta{
+ display:inline-block;
+ margin-top:32px;
+ padding:14px 28px;
+ background:var(--accent);
+ color:white;
+ border-radius:999px;
+ font-weight:500;
+}
+.form-section{
+ background:#f1f5ff;
+}
+form{
+ max-width:560px;
+ display:grid;
+ gap:24px;
+}
+input, textarea{
+ width:100%;
+ padding:16px 18px;
+ border-radius:14px;
+ border:1px solid #e5e7eb;
+ font-family:inherit;
+ font-size:1rem;
+}
+textarea{min-height:140px;resize:vertical}
+button{
+ padding:16px 28px;
+ border:none;
+ border-radius:999px;
+ background:var(--accent);
+ color:white;
+ font-size:1rem;
+ font-weight:500;
+ cursor:pointer;
+}
+.details{
+ display:grid;
+ gap:16px;
+}
+footer{
+ padding:80px 8vw;
+ border-top:1px solid #e5e7eb;
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+}
+</style>
+</head>
+
+<body>
+
+
+<nav>
+ <a href="index.html">Dragomir</a>
+ <ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="services.html">Services</a></li>
+  <li><a href="contact.html">Contact</a></li>
+ </ul>
+</nav>
+
+
+<section class="hero">
+ <div>
+  <h1>Let’s create something meaningful together</h1>
+  <p>If you have a project, idea, or just want to say hello, I’d love to hear from you.</p>
+ </div>
+ <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+</section>
+
+<section class="form-section">
+ <h2 style="font-size:2.6rem;margin-bottom:40px">Start a conversation</h2>
+ <div style="display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:flex-start">
+  <form>
+   <input type="text" placeholder="Your name">
+   <input type="email" placeholder="Email address">
+   <textarea placeholder="Tell me about your project"></textarea>
+   <button type="submit">Send message</button>
+  </form>
+  <div class="details">
+   <p><strong>Email</strong><br>hello@dragomir.design</p>
+   <p><strong>Location</strong><br>Available worldwide (remote)</p>
+   <p><strong>Availability</strong><br>Open for freelance & collaborations</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <h2 style="font-size:2.6rem">What happens next?</h2>
+ <p>I typically respond within 1–2 business days. We’ll start with a short conversation to understand your goals and see if we’re a good fit.</p>
+ <a class="cta" href="#">View my work</a>
+</section>
+
+<footer>
+ <p>© 2026 Dragomir</p>
+ <p>hello@dragomir.design</p>
+</footer>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+gsap.from("nav",{y:-40,opacity:0,duration:.8,ease:"power2.out"});
+gsap.from(".hero>*",{opacity:0,y:40,stagger:.15,duration:1,ease:"power3.out"});
+gsap.from("form>*",{
+ opacity:0,y:30,stagger:.1,duration:.6,ease:"power3.out",
+ scrollTrigger:{trigger:"form",start:"top 80%"}
+});
+</script>
+
+</body>
+</html>
